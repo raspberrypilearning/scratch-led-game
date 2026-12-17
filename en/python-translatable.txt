@@ -1,0 +1,32 @@
+At this point you could print out article, 
+to see all of the data that you get back
+and pick some pieces you'd like to work with. 
+
+Get the title and some short details
+from the Wikipedia article
+
+Image identifier
+
+Amazing image identifier!
+
+This application will identify images and tell you about their contents. Simply upload an image to see how it works. 
+
+Upload new File
+
+Define the upload folder for the app
+
+Check if it's a POST request
+
+Get the image file from the request
+
+Get the filename of the image
+
+Save the file into the upload folder so it can be used elsewhere
+
+Redirect the user to the "uploaded_file" function,
+passing it the filename of the file that was just saved
+
+If it's not a POST request
+
+Upload new File 
+                      
