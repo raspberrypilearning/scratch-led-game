@@ -9,21 +9,15 @@ listed: true
 copyedit: true
 last_tested: "2021-02-25"
 steps:
-  - 
-    title: Ce que tu vas faire
-  - 
-    title: Tester ton circuit
-  - 
-    title: Coder ton circuit
+  - title: Ce que tu vas faire
+  - title: Tester ton circuit
+  - title: Coder ton circuit
     completion:
       - engaged
-  - 
-    title: Ajouter une autre LED
+  - title: Ajouter une autre LED
     completion:
       - internal
-  - 
-    title: Défi
+  - title: Défi
     completion:
       - external
-  - 
-    title: Que peux-tu faire maintenant ?
+  - title: Que peux-tu faire maintenant ?

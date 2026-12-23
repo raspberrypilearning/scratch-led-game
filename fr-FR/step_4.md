@@ -24,7 +24,7 @@ Fais un clic droit sur le script de la scène qui calcule la distance jusqu'au h
 
 --- task ---
 
-Dans le nouveau script, change le numéro dans les blocs `turn LED (21) [on]`{:class="block3extensions"} et `turn LED (21) [off v]`{:class="block3extensions" } avec le nouveau numéro de ta deuxième LED.
+Dans le nouveau script, change le numéro dans les blocs `turn LED (21) [on]`{:class="block3extensions"} et `turn LED (21) [off v]`{:class="block3extensions"} avec le nouveau numéro de ta deuxième LED.
 
 Dans cet exemple, la broche 20 a été utilisée :
 

@@ -12,7 +12,7 @@ Retire le fil de liaison de la broche 1 et fixe-le plutôt à **la broche 21**. 
 
 --- task ---
 
-Sur le Raspberry Pi, télécharge et ouvre le [projet de démarrage](https://rpf.io/p/en/scratch-led-game-get){:target="_blank"}.
+Sur le Raspberry Pi, télécharge et ouvre le [projet de démarrage](https://rpf.io/p/fr-FR/scratch-led-game-get){:target="_blank"}.
 
 --- collapse ---
 ---
